@@ -56,7 +56,6 @@ else:
         rddatapin=board.D9,
         sidepin=board.D6,
         readypin=board.D5,
-        flux_buffer=flux_buffer,
     )
 
 floppy.find_track0()

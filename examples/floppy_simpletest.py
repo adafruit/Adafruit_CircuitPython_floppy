@@ -13,7 +13,7 @@ import adafruit_floppy
 D24 = getattr(board, "D24") or getattr(board, "A4")
 D25 = getattr(board, "D25") or getattr(board, "A5")
 
-floppy = adafruit_floppy.MFMFloppy(
+floppy = adafruit_floppy.Floppy(
     densitypin=board.A1,
     indexpin=D25,
     selectpin=board.A0,
